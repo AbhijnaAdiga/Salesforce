@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Custom Contact Record Form">
+        <lightning-messages></lightning-messages>
+        <div class="slds-p-around-medium">
+            <lightning-record-edit-form>
+                <lightning-input type="text" label="first name" onchange={handleFirstNameChange}>
+                </lightning-input>
+                <lightning-input type="text" label="Last name" onchange={handleLastNameChange}>
+                </lightning-input>
+                <lightning-input type="Phone" label="Phone" onchange={handlePhoneChange}>
+                </lightning-input>
+                <lightning-input type="Email" label="Email" onchange={handleEmailChange}>
+                </lightning-input>
+                <lightning-input type="text" label="AccountId" onchange={handleAccountIdChange}>
+                </lightning-input>
+                <lightning-button variant="brand" label="Save" onclick={handleSave}> </lightning-button>
+            </lightning-record-edit-form>
+        </div>
+    </lightning-card>
+</template>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>About_College_is_Mandatory</fullName>
+    <active>true</active>
+    <description>About College is Mandatory</description>
+    <errorConditionFormula>ISBLANK(About_College__c )</errorConditionFormula>
+    <errorDisplayField>About_College__c</errorDisplayField>
+    <errorMessage>About College is Mandatory!!</errorMessage>
+</ValidationRule>

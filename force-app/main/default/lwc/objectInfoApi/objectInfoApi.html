@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Object Info Api">
+        <template lwc:if={objectinfo}>
+            <p class="slds-p-around_medium">
+                Object Label: {objectinfo.label}
+            </p>
+            <p class="slds-p-around_medium">
+                API Name: {objectinfo.apiName}
+            </p>
+            <p class="slds-p-around_medium">
+                API Name: {objectinfo.keyPrefix}
+            </p>
+
+        </template>
+    </lightning-card>
+</template>

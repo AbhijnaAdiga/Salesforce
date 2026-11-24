@@ -2,14 +2,13 @@ public with sharing class PrintPDFfromVF {
 
     public Opportunity opp { get; set; }
 
-    public PrintPDFfromVF() {
-
-        Id oppId = ApexPages.currentPage().getParameters().get('id');
+    public PrintPDFfromVF(ApexPages.StandardController sc) {
+        opp = (Opportunity)sc.getRecord();
 
         opp = [
-            SELECT Name, Amount, StageName
+            SELECT Name, Amount, StageName,CloseDate
             FROM Opportunity
-            WHERE Id = :oppId
+            WHERE Id = :opp.Id
         ];
     }
 }

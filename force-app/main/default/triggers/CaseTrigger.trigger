@@ -1,4 +1,4 @@
-trigger CaseTrigger on Case (before insert) {
+trigger CaseTrigger on Case (before insert,after Insert) {
     if(Trigger.isBefore && Trigger.isInsert){
         for(Case caserecord: Trigger.new){
             if(caserecord.Origin == 'Phone'){
@@ -8,5 +8,7 @@ trigger CaseTrigger on Case (before insert) {
         }
         }
     }
-
+    if(Trigger.isafter && Trigger.isInsert){
+        CaseTriggerHandler.CaseCount(Trigger.new);
+    }
 }

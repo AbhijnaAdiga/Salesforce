@@ -1,0 +1,13 @@
+<template>
+    <lightning-card title="Contact Search">
+        <lightning-input label="Enter Name" value={searchkey} onchange={handleNameChange}
+            placeholder="Enter Name to search">
+        </lightning-input>
+        <lightning-button label="Search" variant="brand" onclick={handleSearch}>
+        </lightning-button>
+        <template lwc:if={contacts}>
+            <lightning-datatable key-field="Id" data={contacts} columns={columns}>
+            </lightning-datatable>
+        </template>
+    </lightning-card>
+</template>

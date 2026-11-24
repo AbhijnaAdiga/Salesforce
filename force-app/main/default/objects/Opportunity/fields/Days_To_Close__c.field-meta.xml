@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Days_To_Close__c</fullName>
+    <label>Days To Close</label>
+    <description>Number of days between the date the Opportunity was created and its Close Date. Used to measure sales cycle length and forecast pipeline velocity.</description>
+    <inlineHelpText>Calendar days from the Opportunity creation date to the Close Date. Updates automatically when the Close Date changes; a negative value means the Close Date is before the creation date.</inlineHelpText>
+    <type>Number</type>
+    <precision>18</precision>
+    <scale>0</scale>
+    <formula><![CDATA[CloseDate - DATEVALUE(CreatedDate)]]></formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+</CustomField>

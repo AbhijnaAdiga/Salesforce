@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Additional_Roles__c</fullName>
+    <label>Additional Roles</label>
+    <required>false</required>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Assignee</fullName>
+                <default>false</default>
+                <label>Assignee</label>
+            </value>
+            <value>
+                <fullName>Nominee</fullName>
+                <default>false</default>
+                <label>Nominee</label>
+            </value>
+            <value>
+                <fullName>Appointee</fullName>
+                <default>false</default>
+                <label>Appointee</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

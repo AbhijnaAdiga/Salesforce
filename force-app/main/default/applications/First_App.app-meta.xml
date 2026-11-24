@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionOverrides>
+        <actionName>Tab</actionName>
+        <content>Trialing_out</content>
+        <formFactor>Large</formFactor>
+        <skipRecordTypeSelect>false</skipRecordTypeSelect>
+        <type>Flexipage</type>
+        <pageOrSobjectType>standard-home</pageOrSobjectType>
+    </actionOverrides>
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>First_App</label>
+    <navType>Standard</navType>
+    <tabs>LWC_Fundaments</tabs>
+    <tabs>College__c</tabs>
+    <tabs>Student__c</tabs>
+    <tabs>University__c</tabs>
+    <tabs>Subject__c</tabs>
+    <tabs>Student_Subject__c</tabs>
+    <tabs>Rating__c</tabs>
+    <tabs>ExtPayment__x</tabs>
+    <tabs>ExtOrder__x</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>First_App_UtilityBar</utilityBar>
+</CustomApplication>

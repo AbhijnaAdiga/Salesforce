@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AccountBig__c</fullName>
+    <label>AccountBig</label>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>TestData</relationshipLabel>
+    <relationshipName>TestData</relationshipName>
+    <required>true</required>
+    <type>Lookup</type>
+</CustomField>
