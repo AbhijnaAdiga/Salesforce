@@ -71,46 +71,4 @@ public class Contactriggerhandler {
            }
            }
        }
-    Public static void UpdateSalutation(List<Contact> newrecords){
-        for(Contact con:newrecords){
-            if(con.GenderIdentity=='Male'){
-                con.Salutation='Mr.';
-            }else if(con.GenderIdentity == 'Female'){
-                con.Salutation='Ms.';
-            }
-        }
-    }
-    Public static void CountofCononAcc(List<Contact> newrecords){
-        Set<Id> AccountlistId = new Set<Id>();
-        for(Contact con:newrecords){
-            AccountlistId.add(con.AccountId);
-        }
-        AggregateResult results = [SELECT COUNT(AccountId) contactCount FROM Contact WHERE AccountId IN: AccountlistId];
-        Integer contactCount = (Integer) results.get('contactCount');
-        List<Account> acclst = new List<Account>();
-        for (Id accountId : AccountlistId) {
-    		Account acc = new Account();
-			acc.Id = accountId;
-			acc.Contact_Count__c = contactCount;
-            acclst.add(acc);
-        }
-        update acclst;
-    }
-    Public static void ValidationonNumbofContacts(List<Contact> newrecords){
-        Set<Id> AccountlistId = new Set<Id>();
-        for(Contact con:newrecords){
-            AccountlistId.add(con.AccountId);
-        }
-        AggregateResult results = [SELECT COUNT(AccountId) contactCount FROM Contact WHERE AccountId IN: AccountlistId];
-        Integer contactCount = (Integer) results.get('contactCount');
-        //Map<Id, Integer> contactCountByAccount = new Map<Id, Integer>();
-        if(contactCount > 2){
-            for(Contact cont:newrecords){
-                if(cont.AccountId != null){
-                cont.addError('Contact cannot be added as there is already 2 active accounts associated with this AccountId');
-                }
-            }
-        }
-    }
-    
 }

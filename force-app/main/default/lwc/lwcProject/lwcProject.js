@@ -1,3 +1,5 @@
 import { LightningElement } from 'lwc';
-
-export default class LwcProject extends LightningElement {}
+import {add,customvalid} from 'c/utilityfunction'
+export default class LwcProject extends LightningElement {
+    
+}
